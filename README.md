@@ -23,6 +23,12 @@ I'm a networks student in Dakar, learning by building. This repository is the fo
 
 Most documents are currently in French, my working language; the structure and rules translate directly, and English versions will follow.
 
+## Quick start
+
+1. Clone this repository where you keep your projects.
+2. Read `AGENTS.md`, then the standards that match your current task.
+3. For a new project, copy `templates/projet/` into it and replace the `<…>` placeholders before your first agent session.
+
 ## Principles
 
 - **Security by Design**: least privilege, minimal exposure, secrets never in plain text, backup before change, verification after.

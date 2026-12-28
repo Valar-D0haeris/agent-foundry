@@ -21,6 +21,12 @@ Je suis étudiant en réseaux informatiques à Dakar et j'apprends en construisa
 
 Dans les skills, agents et adapters, les références au socle utilisent le placeholder `<chemin-du-socle>` : remplacez-le par le chemin réel de votre clone (le script d'installation le fait automatiquement pour les agents copiés).
 
+## Démarrage rapide
+
+1. Clonez ce dépôt là où vous rangez vos projets.
+2. Lisez `AGENTS.md`, puis les standards qui correspondent à votre tâche du moment.
+3. Pour un nouveau projet, copiez `templates/projet/` dedans et remplacez les `<…>` avant votre première session avec un agent.
+
 ## Comment l'adopter
 
 1. Clonez ce dépôt (`agent-foundry`) où vous voulez, par exemple `~/agent-foundry`.
