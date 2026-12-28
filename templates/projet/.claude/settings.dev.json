@@ -1,0 +1,24 @@
+{
+  "$comment": "Profil DEV du socle : lecture + écriture dans le dépôt, paquets, Git local, Docker local. Adapter les gestionnaires de paquets au projet.",
+  "permissions": {
+    "allow": [
+      "Read", "Grep", "Glob", "Edit", "Write",
+      "Bash(git status:*)", "Bash(git log:*)", "Bash(git diff:*)", "Bash(git show:*)", "Bash(git branch:*)",
+      "Bash(git add:*)", "Bash(git commit:*)", "Bash(git switch:*)", "Bash(git checkout -b:*)", "Bash(git restore:*)",
+      "Bash(git stash:*)", "Bash(git fetch:*)", "Bash(git pull:*)", "Bash(git merge:*)", "Bash(git revert:*)", "Bash(git tag:*)",
+      "Bash(npm:*)", "Bash(pnpm:*)", "Bash(npx:*)", "Bash(node:*)", "Bash(bun:*)",
+      "Bash(uv:*)", "Bash(python:*)", "Bash(python3:*)", "Bash(pytest:*)", "Bash(ruff:*)", "Bash(mypy:*)",
+      "Bash(go:*)", "Bash(make:*)", "Bash(shellcheck:*)", "Bash(gitleaks:*)", "Bash(semgrep:*)", "Bash(osv-scanner:*)",
+      "Bash(docker build:*)", "Bash(docker compose up:*)", "Bash(docker compose ps:*)", "Bash(docker compose logs:*)", "Bash(docker ps:*)",
+      "Bash(ls:*)", "Bash(cat:*)", "Bash(head:*)", "Bash(wc:*)", "Bash(mkdir:*)"
+    ],
+    "deny": [
+      "Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)", "Read(**/*.pem)", "Read(**/id_*)",
+      "Bash(git push --force:*)", "Bash(git push -f:*)", "Bash(git reset --hard:*)",
+      "Bash(sudo:*)", "Bash(rm -rf /:*)", "Bash(rm -rf ~:*)", "Bash(curl * | sh:*)", "Bash(docker system prune:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)", "Bash(docker compose down:*)", "Bash(gh pr merge:*)"
+    ]
+  }
+}

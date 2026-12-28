@@ -1,0 +1,38 @@
+# Secrets — jamais versionnés (le modèle .env.example, lui, l'est)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+id_*
+
+# Environnements et dépendances
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Builds, caches, rapports
+dist/
+build/
+.next/
+.turbo/
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Éditeurs et OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Agents : réglages personnels et worktrees
+.claude/settings.local.json
+.claude/worktrees/

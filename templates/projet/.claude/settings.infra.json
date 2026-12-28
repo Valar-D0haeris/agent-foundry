@@ -1,0 +1,16 @@
+{
+  "$comment": "Profil INFRA du socle : profil DEV + push de branches et PR + déploiement STAGING documenté. La prod reste toujours en ask. Remplacer <cibles> par les cibles Makefile réelles.",
+  "permissions": {
+    "allow": [
+      "Bash(git push origin feat/:*)", "Bash(git push origin fix/:*)", "Bash(git push -u origin:*)",
+      "Bash(gh pr create:*)", "Bash(gh pr view:*)", "Bash(gh pr checks:*)", "Bash(gh run view:*)", "Bash(gh run list:*)",
+      "Bash(make deploy-staging:*)", "Bash(make smoke:*)"
+    ],
+    "deny": [
+      "Bash(git push origin main:*)", "Bash(git push --force:*)", "Bash(git push -f:*)"
+    ],
+    "ask": [
+      "Bash(make deploy-prod:*)", "Bash(gh pr merge:*)", "Bash(gh release create:*)"
+    ]
+  }
+}

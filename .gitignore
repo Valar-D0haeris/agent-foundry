@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+*.socle-backup
+.claude/settings.local.json
+.claude/worktrees/

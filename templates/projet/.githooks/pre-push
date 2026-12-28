@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# agent-foundry : refuse tout push direct vers main/master.
+# Remplace la protection de branche de GitHub (payante sur les dépôts privés).
+# On passe par une branche et une Pull Request.
+set -euo pipefail
+while read -r _local_ref _local_sha remote_ref _remote_sha; do
+  case "$remote_ref" in
+    refs/heads/main|refs/heads/master)
+      echo "Push direct vers ${remote_ref#refs/heads/} refusé (socle DevOps)." >&2
+      echo "Crée une branche (git switch -c feat/...), pousse-la, puis ouvre une PR." >&2
+      exit 1
+      ;;
+  esac
+done
+exit 0
